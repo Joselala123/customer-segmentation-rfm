@@ -1,4 +1,7 @@
 # Segmentación de clientes mediante RFM y K-Means
+<p align="center">
+  <img width="700" height="400" alt="Segmentación de Clientes" src="https://github.com/user-attachments/assets/9e80284f-2ca0-4fe4-aaf4-ddba240a06d6" />
+</p>
 
 ## Contexto y objetivo
 
